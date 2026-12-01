@@ -5,4 +5,4 @@ Music Search for Music Nerds is a program for people to search songs that fit sp
 All song data is pulled from the GetSong(Key) API
 
 base url: https://api.getsong.co/
-backlink url: getsongbpm.com
+backlink url: https://getsongbpm.com
