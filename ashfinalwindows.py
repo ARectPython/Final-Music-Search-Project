@@ -1,7 +1,7 @@
 """
 Ashton Rector
 
-Section for information about windows
+Section for information about windows + how the user interacts with them
 """
 
 import tkinter as tk
@@ -24,6 +24,11 @@ class Window:
     def connect_window(self, window_to_connect):
         self.connected_windows.append(window_to_connect)
 
-    def window_swap(self, window_to_go):
-        pass
+  class User:
+    def __init__(self, current_window: Window):
+        current_window = None
+
+    def swap_window(self, window_to_go):
+        self.current_window = window_to_go
+
 
